@@ -1,12 +1,12 @@
 {
     "name": "Volleyball Scoreboard",
-    "version": "0.1",
+    "version": "0.1.1",
     "slug": "volleyball_scoreboard",
     "description": "Flask based scoreboard with websockets",
     "startup": "application",
     "boot": "auto",
     "ports": {
-        "5000/tcp": 5000
+        "5005/tcp": 5005
     },
     "arch": [
         "aarch64",
